@@ -49,13 +49,15 @@ M-Pesa kept apart, and selling that keeps working when the internet drops.
 - Profit uses the **price and cost at the moment of sale**, so later price changes don't rewrite
   old reports.
 - Reports, CSV exports and a daily **Day close** per attendant (expected cash against counted
-  cash).
+  cash). The owner also sees when each attendant logged in and when they closed the day — for
+  example, a login at 8:05 AM and a day close at 8:10 PM. Attendants never see these times.
 
 ### Two staff roles
 - **Attendant:** sell, record wastage, view their own sales, close their day. Cannot see item
   costs, reports or settings.
 - **Owner:** everything — dashboard, items and prices, restock, stock counts, returns and voids,
-  cartridges, staff accounts, reports, import and backup.
+  cartridges, staff accounts, reports, import and backup, plus owner-only attendant login and
+  day-close times.
 
 The rules live inside the database itself (restricted database roles and triggers), so they
 hold even if a screen misbehaves.
