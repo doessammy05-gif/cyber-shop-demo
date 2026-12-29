@@ -1,11 +1,12 @@
-# Cyber Shop — Sales & Stock
+# SM Tech Solutions — Sales & Stock
 
-**A point-of-sale and inventory system made for a Kenyan cyber café.** Printing, photocopying,
-internet, stationery, eCitizen and other services — with stock that counts itself, cash and
-M-Pesa kept apart, and selling that keeps working when the internet drops.
+**A point-of-sale and inventory system made for a Kenyan cyber café**, built by **SM Tech
+Solutions** and used by **Kevcer Cybers**. Printing, photocopying, internet, stationery, eCitizen
+and other services — with stock that counts itself, cash and M-Pesa kept apart, and selling that
+keeps working when the internet drops.
 
-> **This is the public showcase repository.** It shows what Cyber Shop does and how to buy a
-> licensed copy. The app's source code is **not** here — licensed shops receive a private copy.
+> **This is the public showcase repository.** It shows what SM Tech Solutions does and how to buy
+> a licensed copy. The app's source code is **not** here — licensed shops receive a private copy.
 > See [Licence and how to buy](#licence-and-how-to-buy).
 
 ![Sell screen with item grid and running total](screenshots/sell.jpg)
@@ -65,6 +66,15 @@ M-Pesa kept apart, and selling that keeps working when the internet drops.
 The rules live inside the database itself (restricted database roles and triggers), so they
 hold even if a screen misbehaves.
 
+### One owner, several cyber branches
+- Every branch (for example **Kevcer Cybers — Milango Saba, Sakina and Topps**) runs as its own
+  separate copy with its **own database**, **own hosting project** and **own owner login** —
+  branch data never mixes.
+- The owner gets a **My shops** page (owner only) that switches between branches in the **same
+  browser tab**, with no repeated tab-hopping. Attendants never see it.
+- Each branch keeps its own offline queue and login on the device, so switching branches cannot
+  mix up sales or stock.
+
 ### Keeps selling offline
 - Installable web app (PWA) that opens without internet.
 - Sales and wastage made offline wait on the device and sync automatically when the internet
@@ -95,8 +105,8 @@ its **own** hosting project:
 
 ## Licence and how to buy
 
-Cyber Shop is **proprietary software**, not free to use. **One paid licence is required per
-shop.** See [LICENSE](LICENSE) for the full terms.
+SM Tech Solutions is **proprietary software**, not free to use. **One paid licence is required
+per shop.** See [LICENSE](LICENSE) for the full terms.
 
 Buying a licence gives you:
 
@@ -114,11 +124,11 @@ Check the terms of those providers for business use.
 
 ## What this repository is — and is not
 
-- It is a **showcase** for shop owners and anyone evaluating Cyber Shop.
+- It is a **showcase** for shop owners and anyone evaluating SM Tech Solutions.
 - It does **not** contain the application source code, database schema or setup scripts.
 - Viewing this repository grants no right to deploy or use the software — only a paid licence
   does.
 
 ---
 
-© 2026 doessammy05-gif. All rights reserved.
+© 2026 SM Tech Solutions. All rights reserved.
