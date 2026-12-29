@@ -19,6 +19,9 @@ M-Pesa kept apart, and selling that keeps working when the internet drops.
   cash buttons (`Exact`, `200`, `500`, `1,000`, `2,000`).
 - Items can have different units — a biro is sold per pen, printing per page, paper bought by
   the ream and used by the sheet.
+- **Model numbers for the same product.** Type a model number when adding an item (for example
+  earphones: `TWS Pro` and `C50`) and they stay separate items — searchable by model, shown as
+  `Earphones (TWS Pro)` on sale records and reports, and importable with the CSV template.
 
 | Cash / M-Pesa checkout | Dashboard for the day |
 |---|---|
