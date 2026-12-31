@@ -23,6 +23,11 @@ keeps working when the internet drops.
 - **Model numbers for the same product.** Type a model number when adding an item (for example
   earphones: `TWS Pro` and `C50`) and they stay separate items — searchable by model, shown as
   `Earphones (TWS Pro)` on sale records and reports, and importable with the CSV template.
+- **Sales grouped by category.** Each branch's **Sales** screen opens on a **By category** view:
+  **Products** and **Services** sections, then item categories such as Print & Copy, Online
+  services, Stationery and Accessories, each listing the exact items sold with their quantities
+  and sales. Individual receipts stay under **Receipts & returns** for returns and voids;
+  attendants see only their own sales.
 
 | Cash / M-Pesa checkout | Dashboard for the day |
 |---|---|
