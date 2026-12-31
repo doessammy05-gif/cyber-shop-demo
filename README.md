@@ -52,16 +52,22 @@ keeps working when the internet drops.
   enter the official fee, and it is tracked separately from shop charges and profit.
 - Profit uses the **price and cost at the moment of sale**, so later price changes don't rewrite
   old reports.
+- **Operating expenses and net profit / loss.** The owner records the branch's running costs
+  (rent, salaries, electricity, water, internet, transport, licences, repairs, security and
+  other) on the owner-only **Expenses** page. Dashboard and reports show gross profit and then
+  **net profit / loss = gross profit − wastage − operating expenses**. Stock purchases are not
+  entered as expenses — a delivery recorded under **Stock → Restock** is already counted through
+  cost of goods when the items are sold (or as wastage when lost).
 - Reports, CSV exports and a daily **Day close** per attendant (expected cash against counted
   cash). The owner also sees when each attendant logged in and when they closed the day — for
   example, a login at 8:05 AM and a day close at 8:10 PM. Attendants never see these times.
 
 ### Two staff roles
 - **Attendant:** sell, record wastage, view their own sales, close their day. Cannot see item
-  costs, reports or settings.
-- **Owner:** everything — dashboard, items and prices, restock, stock counts, returns and voids,
-  cartridges, staff accounts, reports, import and backup, plus owner-only attendant login and
-  day-close times.
+  costs, expenses, profit, reports or settings.
+- **Owner:** everything — dashboard with net profit / loss, items and prices, restock, stock
+  counts, returns and voids, cartridges, staff accounts, operating expenses, reports, import and
+  backup, plus owner-only attendant login and day-close times.
 
 The rules live inside the database itself (restricted database roles and triggers), so they
 hold even if a screen misbehaves.
@@ -72,6 +78,15 @@ hold even if a screen misbehaves.
   branch data never mixes.
 - The owner gets a **My shops** page (owner only) that switches between branches in the **same
   browser tab**, with no repeated tab-hopping. Attendants never see it.
+- **Live summaries across all shops:** each branch card shows its net sales, gross profit,
+  expenses and net profit / loss for the chosen dates, and the **All shops summary** combines
+  them with a day-by-day comparison. The branch you are viewing reads its own database and asks
+  the other branches for **aggregate totals only** over a private server-to-server link protected
+  by tokens — no database, login, item, customer or individual sale is shared. If a branch is
+  offline or unreachable, the others still show and the missing branch is clearly marked as left
+  out of the combined totals.
+- **Expenses belong to each branch:** to record Sakina's rent, the owner opens Sakina and uses
+  Sakina's own Expenses page. Entries are stored only in that branch's database.
 - Each branch keeps its own offline queue and login on the device, so switching branches cannot
   mix up sales or stock.
 
