@@ -16,7 +16,8 @@ keeps working when the internet drops.
 ### Sell in seconds
 - Tap items on a simple grid grouped by category (Print & Copy, Stationery, Online services,
   Other services), with favourites and instant search.
-- Take **Cash** or **M-Pesa** (record the transaction code) with a change calculator and quick
+- Take **Cash** or **M-Pesa** (transaction code optional — leave it blank if the customer has not
+  shared it yet) with a change calculator and quick
   cash buttons (`Exact`, `200`, `500`, `1,000`, `2,000`).
 - Items can have different units — a biro is sold per pen, printing per page, paper bought by
   the ream and used by the sheet.
